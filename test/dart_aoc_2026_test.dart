@@ -1,0 +1,13 @@
+import 'package:dart_aoc_2026/day1_task1.dart' as d1t1;
+import 'package:dart_aoc_2026/day1_task2.dart' as d1t2;
+import 'package:test/test.dart';
+
+void main() {
+  test('Day 1 Task 1', () {
+    expect(d1t1.solve(), 485695285);
+  });
+  
+  test('Day 1 Task 2', () {
+    expect(d1t2.solve(), 104035328);
+  });
+}
