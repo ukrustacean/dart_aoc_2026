@@ -1,6 +1,7 @@
 import 'package:dart_aoc_2026/day1_task1.dart' as d1t1;
 import 'package:dart_aoc_2026/day1_task2.dart' as d1t2;
 import 'package:dart_aoc_2026/day2_task1.dart' as d2t1;
+import 'package:dart_aoc_2026/day2_task2.dart' as d2t2;
 import 'package:test/test.dart';
 
 void main() {
@@ -14,5 +15,9 @@ void main() {
 
   test('Day 2 Task 1', () {
     expect(d2t1.solve(), 3790);
+  });
+
+  test('Day 2 Task 2', () {
+    expect(d2t2.solve(), 6409);
   });
 }
